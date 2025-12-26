@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+.container {
+    margin-inline: auto;
+    width: min(90% , 1120px);
+}
+header{
+    background-color: #fafafa;
+    height: 4.5rem;
+}
+.Desk-menu{
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+.Desk-menu .links{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 1rem;
+
+}
+.links a {
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #000;
+}
+.Desk-menu h1{
+    color: #5f6ad4;
+    font-weight: 700;
+    font-size: 2rem;
+}
+.links a:hover{
+    color:#5f6ad4 ;
+}
+.hero{
+     background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.2)) , url("https://media.istockphoto.com/id/2219686550/photo/elementary-students-learning-in-the-computer-lab-with-their-teacher.webp?a=1&b=1&s=612x612&w=0&k=20&c=1UTnIpTZg3dYGB3Nji-6TJWLEzEpveKgbcoqyEZ4jOA="); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.hero h1 {
+    color: white;
+    line-height: 3rem;
+    font-weight: 700;
+}
+.btns{
+    display: flex;
+    justify-content: space-around;
+    
+}
+button{
+    background-color: #343c85;
+    padding: 10px 20px;
+    gap: 10px;
+    border-radius: 1rem;
+    color: white;
+    font-weight: 700;
+    border: none;
+}
+button:hover{
+    background-color: goldenrod;
+}
